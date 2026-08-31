@@ -16,6 +16,7 @@
 
 *{box-sizing:border-box;}
 html{scroll-behavior:smooth;}
+html, body{ max-width:100%; overflow-x:hidden; }
 body{
   margin:0;
   background:var(--bg);
@@ -208,7 +209,7 @@ section{ max-width:var(--max); margin:0 auto; padding:7rem 1.5rem; }
 /* ---------- responsive ---------- */
 @media (max-width: 860px){
   .hero{ grid-template-columns:1fr; }
-  .hero-status{ justify-self:start; text-align:left; }
+  .hero-status{ grid-column:1; justify-self:start; text-align:left; margin-top:1.5rem; }
   .about-grid, .contact-grid{ grid-template-columns:1fr; }
   .service-grid{ grid-template-columns:repeat(2, 1fr); }
 }
